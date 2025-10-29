@@ -29,3 +29,4 @@ src/test/kotlin/
 allure serve build/allure-results
 # or
 ./gradlew allureReport && ./gradlew allureServe
+
