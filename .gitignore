@@ -1,0 +1,10 @@
+# Android / Gradle / IDE
+.gradle/
+build/
+.idea/
+*.iml
+
+# APKs and bundles
+apps/*.apk
+*.apk
+*.aab
