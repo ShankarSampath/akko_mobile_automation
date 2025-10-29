@@ -1,0 +1,5 @@
+/Users/shankar/StudioProjects/akko_mobile_automation/src/test/kotlin/test/LoginTest.kt
+/Users/shankar/StudioProjects/akko_mobile_automation/src/test/kotlin/utils/Diag.kt
+/Users/shankar/StudioProjects/akko_mobile_automation/src/test/kotlin/config/config.kt
+/Users/shankar/StudioProjects/akko_mobile_automation/src/test/kotlin/page/LoginPage.kt
+/Users/shankar/StudioProjects/akko_mobile_automation/src/test/kotlin/base/DriverManager.kt
