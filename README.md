@@ -3,7 +3,7 @@
 # Mobile Login – Automated Tests (Appium + Kotlin + JUnit5 + Allure)
 
 ## What’s covered
-- ✅ Successful login
+- ✅ Successful login 
 - ✅ Client-side validation (empty/short/invalid phone, empty password)
 - ✅ Server-side auth failures (wrong password / unknown phone)
 
